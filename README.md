@@ -58,7 +58,7 @@ Local upgrade tools are also included:
 - `Tools/WeActStudio_Upgrade_Tool.7z` - Windows GUI (`64bit/WeActStudio_Upgrade_Tool.exe`)
 - `Tools/WeActStudio_Upgrade_Tool_Python.7z` - command line
 ## Online Emulator
-<https://pd-trigger-v1-emu.app.workbuddy.host/>
+<https://pd-trigger-v1-emu.app.workbuddy.host/?sharecode=WEQQK4CSXV/>
 
 The **real firmware** compiled to WebAssembly, running in the browser. The ST7735S screen,
 the INA226 gauge and the three keys are modelled as devices, and the virtual source can be

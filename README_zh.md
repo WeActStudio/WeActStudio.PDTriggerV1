@@ -57,7 +57,7 @@
 - `Tools/WeActStudio_Upgrade_Tool.7z` —— Windows 图形界面（`64bit/WeActStudio_Upgrade_Tool.exe`）
 - `Tools/WeActStudio_Upgrade_Tool_Python.7z` —— 命令行
 ## 在线仿真
-<https://pd-trigger-v1-emu.app.workbuddy.host/>
+<https://pd-trigger-v1-emu.app.workbuddy.host/?sharecode=WEQQK4CSXV/>
 
 把**真实固件**编译成 WebAssembly 在浏览器里运行：屏幕（ST7735S）、INA226、三个按键都有器件模型，
 虚拟电源可在 PD / QC / DC 之间切换并配置 PDO 档位，另带电子负载 —— 不接硬件就能操作界面、
